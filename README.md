@@ -4,7 +4,7 @@ Dashboard desenvolvido em **Power BI** para acompanhar o faturamento e a quantid
 
 > Meu primeiro dashboard: da planilha bruta ao relatório visual, com tratamento de dados no Power Query.
 
-![Visão geral do dashboard](imagens/dashboard.png)
+![Visão geral do dashboard](imag/dashboard)
 
 ---
 
