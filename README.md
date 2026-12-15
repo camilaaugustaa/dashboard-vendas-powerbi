@@ -47,6 +47,8 @@ Transformar uma base de vendas com mais de 200 mil linhas em uma visão rápida 
 
 ## 🔧 Tratamento de dados (Power Query)
 
+![Visão geral do dashboard](img/power_query.png)
+
 Todo o tratamento foi feito no Power Query, **sem uso de DAX**, na consulta `BaseVendas`.
 
 | # | Etapa | Descrição |
