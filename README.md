@@ -113,4 +113,4 @@ Todo o tratamento foi feito no Power Query, **sem uso de DAX**, na consulta `Bas
 ## 👩‍💻 Autora
 
 **Camila**
-`[(https://www.linkedin.com/in/camilaaugustasnt/)]`
+`[https://www.linkedin.com/in/camilaaugustasnt/]`
