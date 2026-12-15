@@ -96,18 +96,8 @@ Todo o tratamento foi feito no Power Query, **sem uso de DAX**, na consulta `Bas
 - **Contoso** e **Litware** concentram mais da metade do faturamento (cerca de $36,4 Mi dos $64,17 Mi).
 - Há um pico claro em **novembro de 2017**, tanto em faturamento quanto em quantidade, indicando sazonalidade de fim de ano.
 - A **América do Norte** concentra o maior volume de vendas, seguida por Europa e Ásia.
-- `[PREENCHER: algum insight seu]`
 
-## 🧠 Aprendizados
 
-- `[PREENCHER: o que você aprendeu e quais foram as dificuldades]`
-
-## 🚀 Próximos passos
-
-- [ ] Adicionar segmentações de dados (ano, categoria, continente)
-- [ ] Calcular margem de lucro usando o Custo Unitário
-- [ ] Criar uma segunda página com detalhamento por produto
-- [ ] Ajustar títulos dos gráficos para ficarem mais curtos e objetivos
 
 ## 📁 Estrutura do repositório
 
@@ -123,4 +113,4 @@ Todo o tratamento foi feito no Power Query, **sem uso de DAX**, na consulta `Bas
 ## 👩‍💻 Autora
 
 **Camila**
-`[PREENCHER: link do LinkedIn]` · `[PREENCHER: link do portfólio]`
+`[(https://www.linkedin.com/in/camilaaugustasnt/)]`
