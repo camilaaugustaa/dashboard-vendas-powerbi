@@ -28,7 +28,7 @@ Transformar uma base de vendas com mais de 200 mil linhas em uma visão rápida 
 
 ## 🗂️ Fonte de dados
 
-- **Origem:** planilha de vendas `[PREENCHER: nome do arquivo]`
+- **Origem:** Vendas.xlsx
 - **Volume:** 203.888 linhas
 - **Período:** junho/2017 a agosto/2019
 
@@ -57,13 +57,13 @@ Todo o tratamento foi feito no Power Query, **sem uso de DAX**, na consulta `Bas
 | 2 | Navegação | Seleção da tabela de vendas |
 | 3 | Cabeçalhos Promovidos | Primeira linha usada como nome das colunas |
 | 4 | Tipo Alterado | Definição dos tipos de dados |
-| 5 | Dividir Coluna por Delimitador | `[CONFIRMAR: qual coluna foi dividida e por quê]` |
+| 5 | Dividir Coluna por Delimitador | coluna país, continente |
 | 6 | Tipo Alterado1 | Ajuste dos tipos após a divisão |
 | 7 | Colunas Renomeadas | Padronização dos nomes das colunas |
 | 8 | Colunas Removidas | Remoção de colunas desnecessárias |
-| 9 | Coluna Personalizada Adicionada | `[CONFIRMAR: qual coluna foi criada]` |
+| 9 | Coluna Personalizada Adicionada | coluna cliente, para ajustar o nome ex: Santos, Camila -> Camila Santos, utilizando coluna de exemplo |
 | 10 | Colunas Renomeadas1 | Renomeação da coluna criada |
-| 11 | Multiplicação Inserida | `[CONFIRMAR: Preço Unitário × Qtd. Vendida = Faturamento]` |
+| 11 | Multiplicação Inserida |  Preço Unitário × Qtd. Vendida = Faturamento |
 | 12 | Colunas Renomeadas2 | Renomeação da coluna calculada |
 | 13 | Colunas Removidas1 | Remoção da coluna `Nome Cliente`, desnecessária para a análise |
 
